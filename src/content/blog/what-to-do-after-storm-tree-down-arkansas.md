@@ -2,6 +2,7 @@
 title: "What to Do After a Storm Knocks Down a Tree in Arkansas"
 description: "Storm knocked down a tree in Arkansas? A 24-year pro walks you through what to do first, what's dangerous to avoid, and how to protect your insurance claim."
 pubDate: 2026-05-03
+updatedDate: 2026-12-02
 heroImage: "/images/arkadelphia-ar-storm-damage-uprooted-oak-tree-removal.webp"
 heroAlt: "Storm-damaged uprooted oak tree down in a yard awaiting removal in Arkadelphia, AR"
 author: "Robbie Plyler"
@@ -43,7 +44,9 @@ Having a claim number before you call a tree service is useful because many legi
 
 One thing worth knowing: insurance companies may send their own adjuster to assess the damage before authorizing full payment. Don't let anyone pressure you into completing the job before the adjuster has had a chance to see the original damage. Emergency tarping to prevent further water intrusion is usually fine and often covered — full removal before an adjuster visit can sometimes complicate a claim.
 
-## Step 4: Call a Local, Licensed Tree Service
+## Step 4: Who Do You Call When a Tree Falls on Your House or in Your Yard?
+
+If power lines are down, call 911 and your utility company first. Then call your insurance agent, and then a local tree service that's licensed and insured and can show you proof of both. If the tree is on your house, it needs a crew that knows rigging, not just a chainsaw.
 
 After a major storm event in Arkansas, you will likely see crews you've never heard of going door to door within 24 to 48 hours. Some of these are out-of-state storm chasers who follow severe weather events looking for work. Some are legitimate. Many are not. This is one of the most consistent patterns we see after every significant storm season in this part of the state.
 
@@ -52,6 +55,18 @@ The risks with unknown crews are real. An uninsured crew member who gets injured
 Work with a company you can verify locally. Check Google reviews. Ask a neighbor. Call the number and see if a real person picks up. Ask to see a certificate of insurance before any work starts — specifically general liability and workers' compensation. These are two separate coverages and both matter. General liability covers damage to your property. Workers' comp covers injuries to the crew on your job. If a company can't produce both, move on.
 
 A fallen tree on a structure is a more complex removal than a tree in an open yard. When a tree is resting on a building, its weight is distributed differently than when it's on the ground. Cutting it without understanding the load distribution can cause sections to shift or drop unpredictably. This is technical work that requires experience with rigging, not just a chainsaw and a truck.
+
+## How Much Does Tree Removal Cost After a Storm?
+
+There's no single price, and we don't quote one without seeing the tree. Storm work usually costs more than a planned removal, because the tree is already broken and loaded with tension, and the crew is often working nights, weekends, or in bad weather.
+
+What sets the price is the size of the tree, where it landed, and whether it's on a structure or power lines. If it hit your house, garage, or fence, your homeowner's policy may cover the damage, so get a claim number first. Our guide to [what tree removal costs in Arkansas](/tree-removal-cost-arkansas) explains every factor, and the estimate is free.
+
+## What Should You Do After a Storm Damages a Tree?
+
+If the tree is still standing, stay out from under it and look it over from a distance. Check for cracks in the trunk, split limbs, broken branches hanging in the canopy, and any new lean, and take photos. Then have it looked at before the next storm, because damage that looks small often turns into a failure later.
+
+The next step covers what to look for on every tree on your property.
 
 ## Step 5: Walk the Rest of Your Property Before the Next Storm
 
