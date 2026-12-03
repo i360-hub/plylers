@@ -1,7 +1,9 @@
 ---
-title: "5 Signs a Tree Is Dying and Needs to Come Down"
-description: "Dying trees don't always look dead. A 24-year pro shares 5 warning signs Arkansas homeowners miss — and why waiting makes removal harder and more expensive."
+title: "How to Tell If a Tree Is Dying or Dead (and When It Needs to Come Down)"
+seoTitle: "How to Tell If a Tree Is Dying or Dead | Plyler's"
+description: "How to tell if a tree is dying or dead: the scratch test, 5 warning signs, pines and oaks, and when it needs to come down. From a 24-year Arkansas pro."
 pubDate: 2026-03-15
+updatedDate: 2026-12-02
 heroImage: "/images/arkadelphia-ar-hazardous-leaning-pine-tree-before-removal.webp"
 heroAlt: "Hazardous leaning pine tree showing signs of decline before removal in Arkadelphia, AR"
 author: "Robbie Plyler"
@@ -11,7 +13,25 @@ A dying tree doesn't always fall over and make it obvious. Most of the time, it 
 
 After 24 years of tree work in Clark County and the surrounding areas, we've seen what happens when people wait too long. A tree that could have been removed cleanly for a reasonable price turns into an emergency job that costs two or three times as much — and puts people at risk in the process.
 
-Here are 5 signs your tree may be dying and what to do about each one.
+Here's how to tell what's going on with your tree, starting with the questions we get asked most.
+
+## How Can You Tell If a Tree Is Dying?
+
+Look for five things: big branches that stay bare in spring, bark falling off in patches, mushrooms or fungus at the base, a new lean, and damage from lightning or a storm. One small dead branch is normal. Several of these signs at once means the tree is in decline.
+
+Each sign is explained below, with what it means and how worried you should be.
+
+## How Can You Tell If a Tree Is Dead?
+
+Do three quick checks on a few different branches. Scratch a small twig with your fingernail: green, moist wood underneath means that part is alive, and dry brown wood means it's dead. Bend a pencil-size twig: live wood bends, dead wood snaps clean. Then rub a bud at the end of a twig between your fingers. Green and moist is alive. Dry and shriveled is dead.
+
+Test several spots around the tree, and test low on the trunk too. The top can die while the lower trunk and roots are still alive. A few dead twigs don't mean much, since every tree drops some dead wood. If you find no green anywhere, the tree is dead.
+
+## How Do You Tell If a Tree Is Dead or Just Dying?
+
+A dying tree still has some green under the bark and some live buds. A dead tree has none. If the scratch test turns up green in some places and brown in others, the tree is alive but in decline.
+
+That difference matters. A dying tree can sometimes stay if the trouble is limited to a few limbs and we take the dead wood out. Once a fungus or canker has hold of a big part of the trunk, though, it won't recover, and it only gets weaker. In winter, don't judge by missing leaves alone. Check the buds and do the scratch test.
 
 ## 1. Dead Branches That Don't Leaf Out in Spring
 
@@ -53,7 +73,57 @@ Storm damage that splits major limbs or cracks the trunk creates entry points fo
 
 If your tree took significant [storm damage](/emergency-storm-damage), have someone look at it before the next storm season. What looks like cosmetic damage from the outside is often the beginning of a decline that ends in a failure at the worst possible time.
 
-## What to Do If You See These Signs
+## How Can You Tell If a Pine Tree Is Dead or Dying?
+
+Watch the needles and the bark. A dying pine's needles fade from green to dull olive, then yellow, then rusty red, usually starting at the top. Once the whole crown has turned, the tree is dead, even if it's still standing straight.
+
+In Arkansas, pine bark beetles are a common cause. Look for small blobs of sap on the trunk about the size of a piece of popcorn, and fine reddish-brown dust in the bark cracks and around the base. Our guide to [pine bark beetles in Arkansas](/pine-bark-beetles-arkansas) walks through the signs in the order you'll see them.
+
+## How Can You Tell If an Oak Tree Is Dying?
+
+The top thins out first. The crown gets sparse, with smaller and fewer leaves, often in one section. Then bark starts falling away in big flakes, leaving patches that turn gray-black and crusty.
+
+Around here, that pattern usually means hypoxylon canker, a fungus that takes over oaks stressed by drought. Once you can see those dark patches, the tree isn't coming back, and an oak can go from rough-looking to dead in a single season. More on that in [why Arkansas oaks die](/oak-tree-diseases-arkansas).
+
+## Why Is My Tree Dying From the Top Down?
+
+Because the top is the farthest point from the roots. When something cuts off the water supply, whether it's a root problem, a disease, or pests, the upper canopy is usually the first part to go. A thinning top is the first sign of hypoxylon canker in oaks, and pines killed by beetles fade from the top as well.
+
+Dead wood up high is also the most dangerous kind, because that's what falls on roofs and cars. Have it looked at before it comes down on its own.
+
+## How Can You Tell If a Tree Is Going to Fall?
+
+Watch for a new lean, soil heaving or cracking on the side opposite the lean, mushrooms or shelf fungus at the base, cracks or splits in the trunk, and big dead limbs. Any one of these means the tree is under stress. A lean with the ground lifting at the base means it's already failing.
+
+A tree with rot inside can look healthy from the outside and still snap or uproot in the next storm. If one of these signs is near your house, your driveway, or where people walk, don't wait to have it checked.
+
+## How Long Can a Dead Tree Stand Before It Falls?
+
+There's no set time. A dead tree can stand for a year or two, but it gets weaker every season, and it can come down in the next storm or with no wind at all.
+
+Dead branches dry out and drop without warning long before the trunk goes. Beetle-killed pines rot from the inside quicker than most people expect. A dead tree also gets more dangerous and more expensive to remove the longer it stands, because there's less sound wood left for a climber to work with.
+
+## How Long Does It Take a Tree to Die?
+
+It depends on what's killing it. An oak with hypoxylon canker can go from rough-looking to dead in a single season. A tree hit by lightning can look fine for a season or two and then die suddenly. Root damage and slow rot can take years.
+
+That's why the warning signs above matter. Most trees give you months or even years of notice before they become dangerous.
+
+## When Does a Tree Need to Be Cut Down?
+
+When it's dead, dying with no way back, or leaning toward something it could hit. Fungus at the base, a lean with the ground lifting, cracks in the trunk, or big dead limbs over the house are all signs a tree needs to come down.
+
+Plenty of trees don't need removal. Some just need the dead wood trimmed out, and we'll tell you so on a free estimate. Our guide on [when to remove a tree](/when-to-remove-a-tree-arkadelphia) covers the judgment calls, including trees close to the house.
+
+## Are Dead Branches Dangerous?
+
+Yes, big ones are. Dead branches dry out, get brittle, and fall without warning, often with no wind or storm to bring them down. A large dead limb over a roof, a driveway, or a play area needs to come off.
+
+Branches that break in a storm and hang up in the canopy are just as bad. Arborists call them widow makers. They can drop hours or days later, so look up before you walk under a storm-damaged tree.
+
+## My Tree Is Dying. What Can I Do?
+
+Have it looked at soon, because waiting rarely helps. If the decline is limited to a few limbs, trimming out the dead wood can buy the tree years. If it's spread through the trunk or the roots, removal is the safe choice, and the sooner it's done, the cleaner and cheaper the job.
 
 The short answer is: don't wait. A tree that's showing multiple signs of decline isn't going to recover on its own. Every season you wait, the wood gets weaker, the removal gets more complicated, and the risk of an unplanned failure goes up. A [dead tree in Arkadelphia](/dead-tree-removal-arkadelphia-ar) only gets more dangerous and more expensive to remove the longer it stands.
 
